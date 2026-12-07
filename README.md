@@ -77,7 +77,7 @@ Over the last 2+ years I've done internships and freelance work for clients acro
 
 ## 🚀 Projects I'm proud of
 
-### 🏢 Matt Carbon (built at DCC)
+### 🏢 Matt Carbon 
 A self-hosted company workspace in **PHP 8.1 + MySQL/MariaDB**: projects, tickets, team workload, private chat, notifications, and a searchable archive of meetings and documents. It also does audio recording with transcription and translation, AI follow-up ticket suggestions, Google Calendar and email notifications, and ships as an installable mobile PWA.
 
 ### 🗣️ Madar (inside Matt Carbon)
@@ -116,7 +116,7 @@ I architected the backend and schema and integrated AI recommendations with **ex
 
 | When | Role | What I did |
 |---|---|---|
-| **Aug 2026 – now** | Software Engineer, **DCC** | Designed and built Matt Carbon and Madar from scratch |
+| **Aug 2026 – now** | Software Engineer | Designed and built Matt Carbon and Madar from scratch |
 | Feb – Mar 2026 | Back End Dev (freelance), Yemeni Student Association | PHP/MySQL library platform for 100+ students and 80+ books |
 | Nov 2025 – Feb 2026 | Lead Developer (freelance), Tourism Office, Oman | Led a two-developer team on a quotation and booking system, from planning to release |
 | Sep 2025 – Jan 2026 | Software Engineer (freelance), UAE security camera company | Responsive marketing landing page, requirements to release |
