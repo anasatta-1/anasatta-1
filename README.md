@@ -15,11 +15,11 @@
 
 ## 👋 Hey, I'm Anas
 
-I'm a software engineer based in **Muscat, Oman**. I graduated in **June 2026** (B.Sc. Software Engineering, Cyprus International University) and now work full-time on-site at **DCC**, where I design and ship production systems from the database all the way to deployment.
+I'm a software engineer based in **Muscat, Oman**. I graduated in **June 2026** (B.Sc. Software Engineering, Cyprus International University) , I design and ship production systems from the database all the way to deployment.
 
 Over the last 2+ years I've done internships and freelance work for clients across Oman, the UAE and beyond, and I've led a small client-facing team. Most of what I build lives at the intersection of **solid backend engineering** and **practical LLM integration**: things like assistants that actually *do* stuff instead of just chatting.
 
-- 🔭 **Right now:** building internal tooling and AI features at DCC
+
 - 🛡️ **Obsessed with:** getting security right (RBAC, CSRF, prepared statements, encrypted tokens)
 - 🤖 **Playing with:** agents with human approval gates, voice interfaces, Gemini and Groq
 - 🌍 **Languages:** Arabic (native), English (fluent), Spanish (conversational)
